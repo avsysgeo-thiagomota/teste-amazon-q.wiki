@@ -61,10 +61,7 @@ Dessa forma:
 * `PUT /api/usuarios/{id}` – Atualizar perfil do usuário
 * `DELETE /api/usuarios/{id}` – Desativar a própria conta
 
-Erro provavelmente seria evitado se eu tivesse detalhado melhor como meu software de fato funcionava. Epecificando melhor suas funcionalidades e regras.
-
-💡 **Possível solução**: Definir claramente quais *endpoints* e operações o sistema precisa, descrevendo as funcionalidades e processos do software para guiar a conversão.
-
+O erro provavelmente seria evitado se eu tivesse detalhado melhor como meu software de fato funcionava. Explicando melhor suas funcionalidades e regras.
 ---
 
 ### Problemas na Documentação
@@ -85,25 +82,25 @@ Especificar para a IA:
 A conversão resultou em um aplicativo Angular que **abre e é funcional** (após alguns ajustes via *prompts* [como nesse exemplo](./_DEBUG_AUTH.md)).
 No entanto, ocorreram problemas:
 
-* Não incluía o **token JWT** nas requisições (corrigido manualmente)
+* Não incluía o **token JWT** nas requisições (corrigido via prompt posterior)
 * Usava métodos HTTP incorretos (POST, GET, PUT, DELETE) em algumas chamadas
 * Criava *endpoints* inexistentes
 * Interpretava de forma genérica as estruturas de dados, sem considerar as especificidades do projeto
 
 Quanto ao layout:
 
-* Não manteve equivalência exata ao original
-* O resultado ficou visualmente mais agradável, mas distante do design esperado
+* Não manteve equivalência exata ao original, mais ainda sim criou um bom layout
 
 💡 **Possível solução**: Fornecer *prompts* mais detalhados, descrevendo:
 
 * As funções e dados necessários para cada tela
 * Como obter e exibir as informações
 * As regras de negócio específicas do sistema
+* Em caso de layout expecificos, descrevelos ou dar exemplos
 
 ---
 
 ## Conclusão
 
-O uso do Amazon Q facilitou bastante a conversão, mas apresentou limitações quando as especificidades do projeto que não foram explicitadas.
-Para minimizar ajustes futuros, é essencial fornecer *prompts* ricos em detalhes técnicos, fluxos de uso e regras de negócio.
+O uso do Amazon Q facilitou bastante a conversão, mas apresentou limitações quando a obter as especificidades do projeto por conta propria.
+Para minimizar ajustes manuais ou prompts posteriores, é essencial fornecer detalhes técnicos, fluxos de uso e regras de negócio.
