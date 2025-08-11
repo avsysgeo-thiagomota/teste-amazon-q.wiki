@@ -10,7 +10,7 @@ Meu prompt inicial foi:
 ## Correções e Ajustes
 
 Após esse prompt inicial, alguns pedidos de correção foram necessários. Amaioria é como esse prompt:
-- [Erro Hibernate](./prompt_API_localhost_8080_api_receitas_130.md)
+- [Erro Hibernate](./_prompt_API_localhost_8080_api_receitas_130.md)
 
 Mas há vezes que tenho que passar contexto, regras de negocioou especificidades pra uma correção efetiva.
 
@@ -82,7 +82,7 @@ Especificar para a IA:
 
 ## Frontend
 
-A conversão resultou em um aplicativo Angular que **abre e é funcional** (após alguns ajustes via *prompts* [como nesse exemplo](./DEBUG_AUTH.md)).
+A conversão resultou em um aplicativo Angular que **abre e é funcional** (após alguns ajustes via *prompts* [como nesse exemplo](./_DEBUG_AUTH.md)).
 No entanto, ocorreram problemas:
 
 * Não incluía o **token JWT** nas requisições (corrigido manualmente)
