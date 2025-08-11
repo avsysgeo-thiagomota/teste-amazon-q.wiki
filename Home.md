@@ -62,6 +62,7 @@ Dessa forma:
 * `DELETE /api/usuarios/{id}` – Desativar a própria conta
 
 O erro provavelmente seria evitado se eu tivesse detalhado melhor como meu software de fato funcionava. Explicando melhor suas funcionalidades e regras.
+
 ---
 
 ### Problemas na Documentação
