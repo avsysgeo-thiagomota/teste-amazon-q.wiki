@@ -9,7 +9,7 @@ Meu prompt inicial foi:
 
 ## Correções e Ajustes
 
-Após esse prompt inicial, alguns pedidos de correção foram necessários. Amaioria é como esse prompt:
+Após esse prompt inicial, alguns pedidos de correção foram necessários. A maioria é como esse prompt:
 - [Erro Hibernate](./_prompt_API_localhost_8080_api_receitas_130.md)
 
 Mas há vezes que tenho que passar contexto, regras de negocioou especificidades pra uma correção efetiva.
