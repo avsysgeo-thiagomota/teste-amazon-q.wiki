@@ -1,5 +1,5 @@
 # Prompt 2
-
+```
 Leia atentamente a documentação localizada em:  
 `C:\Users\Thiago Mota\Documents\GitHub\teste-amazon-q\src\DOCUMENTACAO_CODIGO.md`  
 e também todos os arquivos de código do projeto.
@@ -29,7 +29,7 @@ e também todos os arquivos de código do projeto.
 - Use sempre as versões estáveis mais atuais das tecnologias.  
 - Seja objetivo, mas traga detalhes técnicos explicando o que está fazendo.  
 - Salve todo o processo de migração em um arquivo de log.  
-
+```
 ---
 
 ## Observações da Execução
