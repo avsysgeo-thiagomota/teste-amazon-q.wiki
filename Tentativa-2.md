@@ -40,4 +40,14 @@ Mesmo assim, não consegui obter uma versão funcional.
 
 Quanto mais específicos e maior o contexto dos cenários passados, mais difícil parece ser realizar a conversão.  
 - Em cenários generalistas, ele é muito bom.  
-- Em cenários complexos e não muito usuais, a exigência de correções (com a própria ferramenta de IA e ajustes manuais) aumenta bastante.  
+- Em cenários complexos e não muito usuais, a exigência de correções (com a própria ferramenta de IA e ajustes manuais) aumenta bastante.
+
+## Erros durante a conversão:
+ - Ele adicionou necessidade de estar autenticado para acessar o menu de login. E não foi facil remover essa regra. Ele até tentou configurar no codigo pra que isso não acontecesse. Mas não fez direto mesmo apos o erro ter sido devidamente explicado.
+
+- Endpoins desnecessariose que não eram necessarios para o meu projeto foram criados. Tais quais como ´api/usuarios´ que obtem todos os usuarios. É uma função que não faz sentido pra minha aplicação.
+
+- Erro de uso de tipos em alguns pontos do codigo que trousse problema com hibernate (ORM). Ele corrigiu a maior parte disseo sozinho, mas tive que alterar em um controller que ele não corrigiu
+
+- O frontend acessava endpoins inexistentes. Telas e codigos tiveram que ser adptados pra que rodassem adequandamente.
+
